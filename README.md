@@ -14,12 +14,25 @@ A Windows desktop sales and meeting copilot for freelancers and agencies who sel
 
 Windows 10 and 11.
 
-## Price
+## Plans
 
-Rs 499 once for a lifetime licence on one active Windows device. No subscription, no recurring Amlance AI charge.
+| Plan | Price | Devices |
+| --- | --- | --- |
+| Amlance AI Basic | Rs 499 once, lifetime | 1 Windows PC |
+| Amlance AI Pro | Rs 699 once, lifetime | 2 Windows PCs |
 
-[Buy the lifetime licence](https://buy.polar.sh/polar_cl_fc8vogTa3EziKOKIwck9GKyJrJSMHy0lxTxip1iJCLS)
+Both plans include every feature. The only difference is how many Windows PCs one licence can activate, and you can move a licence to another PC from Settings.
 
+Prices are in INR and exclude GST. GST is calculated at checkout from the billing address and added on top.
+
+## Coupon codes
+
+- `BASIC100` gives Rs 100 off Amlance AI Basic. It works on Basic only.
+- `PRO150` gives Rs 150 off Amlance AI Pro. It works on Pro only.
+
+Enter the code at checkout. The discount comes off the price first, and GST is calculated on the discounted amount.
+
+[Buy Amlance AI Basic](https://buy.polar.sh/polar_cl_fc8vogTa3EziKOKIwck9GKyJrJSMHy0lxTxip1iJCLS) | [Buy Amlance AI Pro](https://buy.polar.sh/polar_cl_i83wFsFh2wO3B7ReNC2v5RG14nD0QX4t5b15F4aRei8)
 
 ## Website
 
