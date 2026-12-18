@@ -20,7 +20,6 @@ Rs 499 once for a lifetime licence on one active Windows device. No subscription
 
 [Buy the lifetime licence](https://buy.polar.sh/polar_cl_fc8vogTa3EziKOKIwck9GKyJrJSMHy0lxTxip1iJCLS)
 
-Code LAUNCH30 takes Rs 150 off the first 50 uses.
 
 ## Website
 
